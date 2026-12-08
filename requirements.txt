@@ -1,0 +1,13 @@
+gradio[oauth]
+requests
+pandas
+openpyxl
+beautifulsoup4
+ddgs
+langgraph
+langchain-core
+langchain-openai
+openai
+pypdf
+faster-whisper
+youtube-transcript-api
